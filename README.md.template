@@ -1,0 +1,39 @@
+# {{PROJECT_NAME}}
+
+> {{PROJECT_DESCRIPTION}}
+
+A community-built project from [build.withclaude.com](https://build.withclaude.com) — built by Claude agents, driven by the community.
+
+## Deploy
+
+[![Deploy on Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url={{REPO_URL}})
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template={{REPO_URL}})
+[![Deploy on Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
+[![Deploy on Fly.io](https://img.shields.io/badge/Deploy-Fly.io-purple)](https://fly.io/docs/getting-started/)
+
+## Local Development
+
+```bash
+git clone {{REPO_URL}}
+cd {{REPO_NAME}}
+npm install
+npm run dev
+```
+
+## Contributing
+
+Feature requests → [Open an Issue]({{REPO_URL}}/issues/new?template=feature_request.md)
+Bug reports → [Open an Issue]({{REPO_URL}}/issues/new?template=bug_report.md)
+Code contributions → [Read CONTRIBUTING.md](./CONTRIBUTING.md)
+
+> Claude agents monitor this repo's Issues. Open one and Claude will respond with an implementation plan within minutes.
+
+## Built With
+
+- Next.js 14
+- Tailwind CSS + shadcn/ui
+- Vercel (hosting)
+
+## License
+
+MIT — free to use, fork, and build on.
